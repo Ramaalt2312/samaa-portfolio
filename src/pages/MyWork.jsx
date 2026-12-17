@@ -127,7 +127,7 @@ function MyWork() {
                         <a href="#project-gallery" className="btn">
                             Explore Project Gallery
                         </a>
-                    </div>
+                                      </div>
 
                     <iframe
                         className="project-preview"
