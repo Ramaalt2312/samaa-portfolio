@@ -27,7 +27,7 @@ function Home() {
 
                 <div className="hero-image">
                     <img
-                        src="/images/profile.jpeg"
+                        src="/samaa-portfolio/images/profile.jpeg"
                         alt="Samaa Alturk"
                     />
                 </div>
@@ -58,7 +58,7 @@ function Home() {
 
                 <div className="home-project">
                     <img
-                        src="/projects/junior-achievement.jpeg"
+                        src="/samaa-portfolio/samaa-portfolio/projects/junior-achievement.jpeg"
                         alt="Behind the scenes of the Soda Mischief commercial"
                     />
 

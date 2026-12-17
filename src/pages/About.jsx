@@ -27,21 +27,21 @@ function About() {
             id: 1,
             title: 'Learning Conversion Copywriting',
             date: 'September 30, 2026',
-            image: '/images/certificate1.png',
+            image: '/samaa-portfolio/images/certificate1.png',
             description: 'Exploring copywriting techniques that encourage audiences to take action.'
         },
         {
             id: 2,
             title: 'Marketing: Copywriting for Social Media',
             date: 'October 2, 2026',
-            image: '/images/certificate2.png',
+            image: '/samaa-portfolio/images/certificate2.png',
             description: 'Developing writing skills for social media marketing and online audiences.'
         },
         {
             id: 3,
             title: 'Video Editing Fundamentals',
             date: 'September 25, 2026',
-            image: '/images/certificate3.png',
+            image: '/samaa-portfolio/images/certificate3.png',
             description: 'Learning about the creative and technical side of video production.'
         }
     ];
@@ -101,7 +101,7 @@ function About() {
                 <div className="community-experience">
                     <img
                         className="volunteer-image"
-                        src="/images/volunteer.png"
+                        src="/samaa-portfolio/images/volunteer.png"
                         alt="NB Racialized Youth Summit volunteers"
                     />
 
