@@ -58,7 +58,7 @@ function Home() {
 
                 <div className="home-project">
                     <img
-                        src="/samaa-portfolio/samaa-portfolio/projects/junior-achievement.jpeg"
+                        src="/samaa-portfolio/projects/junior-achievement.jpeg"
                         alt="Behind the scenes of the Soda Mischief commercial"
                     />
 

@@ -5,8 +5,8 @@ function MyWork() {
         title: 'Soda Mischief',
         category: 'Marketing & Commercial Production',
         description: 'Supporting young entrepreneurs through branding, promotional content, social media, and commercial production.',
-        image: '/samaa-portfolio/samaa-portfolio/projects/junior-achievement.jpeg',
-        file: '/samaa-portfolio/samaa-portfolio/projects/junior-achievement.jpeg',
+        image: '/samaa-portfolio/projects/junior-achievement.jpeg',
+        file: '/samaa-portfolio/projects/junior-achievement.jpeg',
         button: 'View Photograph'
     },
     {
@@ -15,7 +15,7 @@ function MyWork() {
         category: 'Email Marketing & Copywriting',
         description: 'A promotional email campaign designed to showcase personalized gift boxes and encourage customers to shop.',
         image: '/samaa-portfolio/images/eblast-preview.png',
-        file: '/samaa-portfolio/samaa-portfolio/projects/E-Blast.pdf',
+        file: '/samaa-portfolio/projects/E-Blast.pdf',
         button: 'View E-Blast'
     },
     {
@@ -24,9 +24,9 @@ function MyWork() {
         category: 'Multimedia & Visual Storytelling',
         description: 'A podcast pre-production project exploring camera angles, shot composition, lighting, audio equipment, and visual storytelling through a storyboard and production diagram.',
         image: '/samaa-portfolio/images/podcast-preview.png',
-        file: '/samaa-portfolio/samaa-portfolio/projects/birdseye.pdf',
+        file: '/samaa-portfolio/projects/birdseye.pdf',
         button: 'View Production Plan',
-        storyboard: '/samaa-portfolio/samaa-portfolio/projects/storyboard.pdf'
+        storyboard: '/samaa-portfolio/projects/storyboard.pdf'
     },
     {
         id: 4,
@@ -34,7 +34,7 @@ function MyWork() {
         category: 'Website Copywriting',
         description: 'Creative website headlines, supporting copy, and calls to action developed for my personal brand.',
         image: '/samaa-portfolio/images/hero-preview.png',
-        file: '/samaa-portfolio/samaa-portfolio/projects/hero-copy.pdf',
+        file: '/samaa-portfolio/projects/hero-copy.pdf',
         button: 'View Web Copy'
     },
     {
@@ -43,7 +43,7 @@ function MyWork() {
         category: 'Professional Writing',
         description: 'A personal brand backgrounder presenting my professional mission, experience, skills, and achievements.',
         image: '/samaa-portfolio/images/media-preview.png',
-        file: '/samaa-portfolio/samaa-portfolio/projects/media-backgrounder.docx',
+        file: '/samaa-portfolio/projects/media-backgrounder.docx',
         button: 'Download Backgrounder'
     }
 ];
@@ -94,7 +94,7 @@ function MyWork() {
 
                     <img
                         className="featured-image"
-                        src="/samaa-portfolio/samaa-portfolio/projects/junior-achievement.jpeg"
+                        src="/samaa-portfolio/projects/junior-achievement.jpeg"
                         alt="Soda Mischief commercial filming setup"
                     />
                 </div>
@@ -131,7 +131,7 @@ function MyWork() {
 
                     <iframe
                         className="project-preview"
-                        src="/samaa-portfolio/samaa-portfolio/projects/E-Blast.pdf"
+                        src="/samaa-portfolio/projects/E-Blast.pdf"
                         title="Hadiya Gifts email marketing campaign"
                     />
                 </div>
